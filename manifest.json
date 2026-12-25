@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "AliExpress Bundle Redirect",
+  "version": "1.2.0",
+  "description": "Redirects AliExpress Bundle Deals pages directly to the product page.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.aliexpress.com/*",
+        "https://aliexpress.com/*"
+      ],
+      "js": [
+        "redirect.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
